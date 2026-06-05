@@ -1,5 +1,5 @@
 ---
-title: "Your Browser Session Is API Access"
+title: "Your Browser Session Is Programmatic Access"
 date: 2026-06-05T12:00:00-04:00
 draft: true
 categories:
@@ -10,115 +10,87 @@ tags:
   - AI
 ---
 
-DevOps would not give me a service account for programmatic access.
+A service account is the right way to automate a production system.
 
-So I logged in through the browser and used my own session instead.
+But refusing to issue one does not mean users cannot automate the system. It usually means they will automate it with their own browser session instead.
 
-That sounds like a workaround. It is really a reminder that API specific service accounts are not the boundary people think they are anymore. If a user can perform an action in the browser, and the browser talks to APIs, then that user already has programmatic access to your backend.
+That is the uncomfortable part. If a user can do something in the web app, and the web app talks to backend APIs, then the user already has some form of programmatic access.
 
-You can refuse to hand out a token. You cannot make HTTP stop existing. Annoying, I know. Someone should file a ticket against the internet.
+The question is not "can this user call the API?" They already are. The question is whether you want that automation to run through a supported identity with clear permissions and audit trails, or through someone's personal login because the official path was blocked.
 
 ## The browser is already an API client
 
-Modern web apps are not magic documents that happen to update themselves. They are JavaScript clients calling JSON endpoints.
+Modern web apps are JavaScript clients calling JSON endpoints. Search pages call search endpoints. Export buttons call report endpoints. Admin screens call mutation endpoints. The browser needs URLs, headers, cookies, request bodies, and response shapes because that is how the page works.
 
-Open DevTools. Click around. Watch the network tab.
+Open DevTools and watch the network tab during normal usage. You will see the real contract between the frontend and the backend: REST endpoints, GraphQL requests, session cookies, bearer tokens, CSRF headers, pagination parameters, filters, and response models.
 
-You will see the real application:
+None of this is secret. It is not even especially hidden. It is sitting in the browser, wearing a little trench coat labeled "implementation detail."
 
-- REST endpoints
-- GraphQL requests
-- bearer tokens
-- session cookies
-- CSRF headers
-- request payloads
-- response shapes
+If a browser can call an endpoint, a script can often call the same endpoint. It may need cookies. It may need a CSRF token. It may need to copy a header or preserve a request sequence. Those things can slow someone down, but they are friction. They are not an authorization model.
 
-The UI is just the polite version of the client. The network tab is the honest version.
+## AI lowers the cost
 
-If the browser can call an endpoint, a script can probably call the same endpoint. Maybe it needs cookies. Maybe it needs a header. Maybe it needs a CSRF token pulled from the page. That may slow someone down, but it is not a security model. It is a scavenger hunt with better fonts.
+This used to require patience. You clicked through the app, copied requests, compared payloads, renamed fields, and slowly built a mental model of the backend. It was not hard, exactly. It was boring, which is often worse.
 
-## AI makes the scavenger hunt short
+Now you can hand a pile of captured requests to Claude, ChatGPT, or whatever coding tool you are using this week and ask it to infer the API shape. It will spot patterns in routes, IDs, filters, payloads, and error responses. It will generate a small client. It will get some details wrong, because production APIs are where tidy abstractions go to develop trust issues, but the feedback loop is short.
 
-This used to require patience.
+Run the command. See what failed. Paste the failure back in. Try again.
 
-You would click through the app, copy requests, compare payloads, rename fields, and slowly build a mental model of the backend. It was not hard, but it was tedious.
+That changes the economics. Reverse engineering enough of a web app's API to automate a task has gone from "developer with a free afternoon" to "developer with a free lunch break."
 
-Now you can feed the captured requests to Claude, ChatGPT, or whatever tool you are using this week and ask it to infer the API.
+## GraphQL makes the shape easier to find
 
-It will notice patterns.
+GraphQL is not insecure by default. It is a good tool when it is designed and authorized properly.
 
-It will find IDs.
+It does, however, make discovery easier when teams treat obscurity as a control. If introspection is enabled, the API can describe its types, queries, mutations, fields, arguments, and relationships. If introspection is disabled, the browser still sends GraphQL documents over the wire during normal usage. A user can collect those operations and rebuild the parts of the client they actually need.
 
-It will map create, update, delete, search, pagination, sorting, filters, headers, and error formats.
+The important part is boring and non-negotiable: authorize the operation and the object. Do not depend on users being unaware that a field or mutation exists.
 
-It will write a client.
+If knowing the name of a field breaks your security model, the field name was not the problem.
 
-It will probably get a few things wrong, because production systems are where clean abstractions go to get weird. But the feedback loop is fast. Run the command, see the failure, paste the failure back in, try again.
+## Personal account vs service account is not the real boundary
 
-That is the part that changed. Reverse engineering a web app's API went from "developer with a free afternoon" to "developer with a free lunch break."
-
-## GraphQL makes this louder
-
-GraphQL is especially fun here, in the same way a smoke alarm at 2 AM is fun.
-
-If introspection is enabled, the user can ask the API what types, queries, mutations, fields, arguments, and relationships exist. The API will hand over the map.
-
-If introspection is disabled, the browser still sends GraphQL documents over the wire. The user can collect those operations from the network tab and rebuild a useful client from the observed traffic.
-
-GraphQL is not insecure by default. But it does make the shape of your application easier to discover if you treat obscurity as a control.
-
-Basically, if your authorization model depends on users not knowing what fields exist, you do not have an authorization model. You have vibes.
-
-## The account type is not the boundary
-
-The mistake is thinking "personal account" means "manual access" and "service account" means "programmatic access."
+The common mistake is treating "personal account" as manual access and "service account" as programmatic access.
 
 That distinction is organizational. It is not technical.
 
-A personal account can be automated.
+A personal account can be automated. A service account can be abused manually. The real boundary is what the identity is allowed to do, how it is monitored, and how easy it is to revoke without collateral damage.
 
-A service account can be manually abused.
-
-The real boundary is what the identity is allowed to do. The account type only changes how you manage ownership, rotation, audit trails, and lifecycle.
-
-Service accounts still matter. They are useful because they make automation explicit:
+Service accounts still matter because they make automation explicit:
 
 - ownership is clear
-- credentials can be rotated without breaking a person's login
 - permissions can be scoped to the job
+- credentials can be rotated without breaking a person's login
 - audit logs are easier to understand
-- access can survive employee turnover
+- access can survive role changes and employee turnover
 
-Refusing to create one does not prevent automation. It just encourages automation through a worse identity.
+Refusing to create a service account does not prevent automation. It just encourages automation through a worse identity.
 
-Now your script runs as Brad from Engineering instead of `inventory-sync-prod`. Great. We fixed governance by making the audit log lie.
+Now the job runs as Brad from Engineering instead of `inventory-sync-prod`. The audit log technically has a name in it, which is nice, but the name is lying about what is happening. Progress.
 
 ## What actually helps
 
-Do not rely on hidden endpoints. Do not rely on "the UI does not expose that." Do not rely on users being too busy to inspect requests. AI removed a lot of the boredom from that process.
+The fix is not pretending the frontend API surface is invisible. It is designing the backend as if every browser request can be inspected, replayed, and automated, because it can.
 
-Instead:
+Practical controls look like this:
 
 - authorize every operation server side
 - authorize at the object level, not just the route level
-- assume every browser request can be replayed
-- log meaningful actor, client, and request metadata
+- use scoped roles for real business workflows
+- issue service accounts for legitimate automation
+- log the actor, client, operation, target object, and outcome
 - use short lived tokens where possible
-- rotate secrets without drama
-- rate limit expensive operations
-- make official APIs boring and well documented
-- provide scoped service accounts for legitimate automation
+- rotate credentials without drama
+- rate limit expensive or bulk operations
+- document official APIs so people do not have to reverse engineer the unofficial ones
 
 The boring option is the good option. Give people a supported path. Make the safe thing easier than the weird thing.
 
-Because if someone has a real business need, they will solve it. If the official answer is "no," the unofficial answer may be a cookie, a copied header, and a script named `final_final_really_final.ps1`.
+Because if someone has a real business need and the only answer is "no," they may still solve the problem. Now you have a script running under a personal session, maintained by whoever inherited the folder named `final_final_really_final`.
 
 ## The caveat
 
-This is not an argument for bypassing policy or scraping systems you are not allowed to access.
-
-Use your own account. Stay inside your permissions. Do not exfiltrate data. Do not turn a governance problem into a security incident because you wanted to win an architecture argument on a Tuesday.
+This is not an argument for bypassing policy or scraping systems you are not allowed to access. Use your own account, stay inside your permissions, and do not turn a governance problem into a security incident because you wanted to win an architecture argument on a Tuesday.
 
 The point is simpler than that:
 
