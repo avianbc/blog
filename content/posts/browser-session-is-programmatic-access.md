@@ -1,7 +1,6 @@
 ---
 title: "Your Browser Session Is Programmatic Access"
 date: 2026-06-05T12:00:00-04:00
-draft: true
 categories:
   - Programming
 tags:
