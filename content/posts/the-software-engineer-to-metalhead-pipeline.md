@@ -54,7 +54,9 @@ The progression was gradual:
 4. Metal
 5. Extreme metal with band names and song titles I cannot display during a meeting
 
-My listening history now starts with Deafheaven and Panopticon, followed closely by Russian Circles and Whirr. Farther down are Agalloch, Opeth, White Ward, Alcest, MØL, Drudkh, Blood Incantation, Blut aus Nord, Rivers of Nihil, and other bands that are difficult to recommend during a normal workplace conversation.
+This is not a theory based on three carefully selected playlists. [Last.fm has tracked](https://www.last.fm/user/avianbc) 155,913 songs across 10,717 artists for me since 2007. My all-time top seven are Deafheaven, Panopticon, Russian Circles, Buckethead, Whirr, Four Tet, and Aphex Twin. Extreme metal, post rock, shoegaze, and electronic music all made it through the optimization process.
+
+Farther down are Agalloch, Opeth, White Ward, Alcest, MØL, Drudkh, Blood Incantation, Blut aus Nord, Rivers of Nihil, and other bands that are difficult to recommend during a normal workplace conversation.
 
 I started with Bach because music without lyrics helped me concentrate. I arrived at extreme metal by following that requirement to its logical conclusion.
 
@@ -74,7 +76,7 @@ I treated this whole thing as a joke for years, but the research mostly agrees w
 
 A survey of 2,242 professional software developers found that developers commonly listen to music to block background noise and regulate their mood. They reported listening more often while writing code or doing repetitive tasks, and less often during code review or while learning something new. That matches my experience. Music is great when I know where I am going. Difficult debugging still gets the pause button. ([Barton et al., 2019](https://doi.org/10.1109/MS.2019.2906312))
 
-A systematic review covering 95 articles and 154 experiments found that music with lyrics was more detrimental than instrumental music, particularly for memory and reading comprehension. Instrumental music was less disruptive, although it could still impair difficult tasks. The conclusion is not that understandable lyrics consume some of the same limited resources as language heavy work. ([Cheah et al., 2022](https://doi.org/10.1177/20592043221134392))
+A systematic review covering 95 articles and 154 experiments found that music with lyrics was more detrimental than instrumental music, particularly for memory and reading comprehension. Instrumental music was less disruptive, although it could still impair difficult tasks. The conclusion is not that metal adds CPU cores. It is that understandable lyrics consume some of the same limited resources as language heavy work. ([Cheah et al., 2022](https://doi.org/10.1177/20592043221134392))
 
 A later experiment compared silence, lyrical music, and instrumental lo-fi music. Lyrics impaired verbal memory, visual memory, and reading comprehension by about 0.3 standard deviations. Instrumental music produced no credible improvement or impairment. Less distracting is not the same as smarter, but less distracting is useful when the alternative is an open office. ([Souza and Barbosa, 2023](https://doi.org/10.5334/joc.273))
 
@@ -86,13 +88,13 @@ Nobody in these studies tested whether unintelligible shrieking from an atmosphe
 
 I have joked that Spotify has increased my productivity more than AI has. After looking at the research, I am not sure it is entirely a joke.
 
-AI saves time in obvious chunks. It writes a function, explains an unfamiliar API, or finds something I missed. Music works at a lower level. It gets me into the chair, keeps me there, and makes a tedious afternoon slightly less tedious. That is difficult to measure, but I have been doing it for most of my career. Small improvements add up when you repeat them for decades.
+AI saves time in obvious chunks. It writes a function, explains an unfamiliar API, or finds something I missed. Music works at a lower level. It gets me into the chair, keeps me there, and makes a tedious afternoon slightly less tedious. That is difficult to measure, but Last.fm has logged an average of 22 songs a day for more than 19 years. Small improvements add up when you repeat them for decades.
 
 ## Going Full Circle
 
 Coding agents have also started reversing the pipeline. Tools like Claude Code handle more of the mechanical typing now while I spend more time directing and reviewing.
 
-Somewhere along the way I started listening to lyrics again. I freed up enough language processing capacity for Aesop Rock. Unfortunately, this may require more capacity than the code did.
+Somewhere along the way I started listening to lyrics again. Aesop Rock is now my seventh most played artist over the past year and fourth over the past three months. I freed up enough language processing capacity for him. Unfortunately, this may require more capacity than the code did.
 
 He has already summarized our approach to technological problems:
 
