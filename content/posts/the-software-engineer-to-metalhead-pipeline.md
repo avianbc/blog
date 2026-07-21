@@ -6,206 +6,104 @@ categories:
 tags:
   - Productivity
   - Music
-draft: true
 ---
 
-<!--
-STATUS: Outline only. Replace bracketed prompts with your own writing.
+I did not seek out extreme metal because I wanted increasingly extreme music. I accidentally optimized my work music until screaming became a feature.
 
-Core argument:
-I did not seek out extreme metal because I wanted increasingly extreme music.
-I accidentally optimized my work music until screaming became a feature.
+## The Open Office
 
-Keep this personal and chronological. The research validates the joke, but the
-pipeline is the post. Aim for roughly 900 to 1,300 words after filling it in.
--->
+Open offices are built on the idea that removing walls makes people collaborate. It mostly makes them audible.
 
-## The Problem
+I could hear the secretary answering call after call. I could hear a salesperson relentlessly cold calling businesses. I could hear every nearby conversation, whether or not anyone involved had spoken to me. One coworker made **"I'M ALL JACKED UP ON MOUNTAIN DEW"** from *Talladega Nights* his text notification. It was funny the first few times.
 
-[Open with the contradiction in two or three sentences: you are a fairly normal
-software engineer whose headphones sound like an industrial accident. Explain
-that this was not an aesthetic decision. It was the predictable result of trying
-to concentrate in an open office.]
+All of this was happening while I was trying to hold a program in my head. A stray conversation could evict half the call stack.
 
-<!-- Possible opening ingredients, not finished prose:
-- I did not choose extreme metal. Office architecture chose it for me.
-- The modern open office is an elaborate system for making sure everyone can
-  hear everyone else schedule a dentist appointment.
-- Present the "pipeline" immediately: coworkers -> headphones -> instrumental
-  music -> foreign lyrics -> incomprehensible vocals -> extreme metal.
--->
+Headphones became mandatory. The choice was never music versus perfect silence. It was music versus a room full of intelligible speech, ringing phones, and a tiny NASCAR fan screaming from someone's pocket.
 
-[ANECDOTE: Describe the first open office where this became a problem. What
-could you hear? Conversations, meetings, keyboards, phone calls, chewing? What
-kind of programming were you trying to do? Include one concrete scene.]
+## Removing the Lyrics
 
-## Headphones Became Mandatory
+Music covered the office, but lyrics created a smaller version of the same problem. If I could understand the words, my brain would listen to them. That is not especially useful while reading documentation, naming things, or remembering why a boolean was inverted three methods ago.
 
-[Explain why silence was not actually available. The real comparison was not
-music versus a silent library. It was music versus intelligible speech from
-nearby coworkers.]
+Apparently my brain can parse only one poorly documented language at a time.
 
-[Describe your initial listening habits. What did you play before this process
-started? Did you deliberately make a coding playlist, or just start wearing
-headphones?]
+So I removed the lyrics.
 
-<!-- Point worth making:
-Predictable sound can be easier to ignore than unpredictable speech. This also
-sets up the research later without interrupting the story here.
--->
+I listened to classical music, electronic music, jazz, and anything else that could fill the room without attempting to tell me a story. Bach worked. So did Four Tet, Aphex Twin, Boards of Canada, Bonobo, and Squarepusher. Post rock was almost purpose built for this. Russian Circles, Mogwai, Tortoise, Explosions in the Sky, Pelican, and Godspeed You! Black Emperor could build an entire landscape without asking the language processing part of my brain to participate.
 
-## Lyrics Were the Next Problem
+## Shoegaze Was the Gateway Drug
 
-[Explain when you noticed that English lyrics competed with reading code,
-documentation, naming things, or holding a problem in your head. Use a specific
-example if possible.]
+Shoegaze found a loophole.
 
-[Describe the first workaround: Bach, classical music, soundtracks, electronic
-music, or whatever you actually used. Name two or three real artists, albums,
-or playlists from that period.]
+It technically has lyrics, but the vocals are often buried inside layers of guitars, reverb, and distortion. The singer is present. The words are more of a rumor.
 
-<!-- Optional quip ingredients:
-- The music successfully covered my coworkers, then started interrupting me in
-  a more organized rhythm.
-- Apparently my brain can parse only one poorly documented language at a time.
-- Vocals were fine. Words were the bug.
--->
+Slowdive, Whirr, DIIV, and bands around that sound fit into the same mental slot as instrumental music. I could hear a voice without automatically parsing a sentence. Shoegaze became the bridge between music with no vocals and music with vocals that did not behave like language.
 
-## Foreign Lyrics Were Basically Instrumental
+Foreign language music worked for the same reason. If I did not understand the words, the voice became another instrument. Research published much later would find that lyrics interfere more with reading when the lyrics and the text use the same language. I arrived at roughly the same result through the rigorous scientific method of being annoyed at work.
 
-[Tell the story of discovering that vocals stopped being distracting when you
-could not understand the language. Which language, artist, or song revealed
-this? Was the realization immediate or gradual?]
+That left one obvious optimization.
 
-[Clarify that you were not ignoring the singer. The voice became texture rather
-than a second stream of semantic information.]
+## Screaming Is Basically a Foreign Language
 
-<!-- This is a good place for a short escalation ladder:
-1. Instrumental music
-2. Music with lyrics I could not understand
-3. Music with lyrics nobody could understand
--->
+Metal growls are vocals, but they rarely interrupt me with recognizable sentences. Extreme metal solved the lyrical interference problem while adding considerably more energy than Bach.
 
-## Screaming Is a Foreign Language If You Try Hard Enough
+The progression was gradual:
 
-[Deliver the central turn: growls and screams passed the same test as foreign
-lyrics. They carried energy without delivering intelligible sentences for your
-language-processing brain to follow.]
+1. Classical, electronic music, and jazz
+2. Post rock
+3. Shoegaze and foreign language music
+4. Metal
+5. Extreme metal with band names and song titles I cannot display during a meeting
 
-[Describe the musical progression honestly. Which bands or subgenres served as
-bridges? Do not jump straight from Bach to the most extreme artist unless that
-is genuinely what happened. Fill in the actual sequence from your listening
-history.]
+My listening history now starts with Deafheaven and Panopticon, followed closely by Russian Circles and Whirr. Farther down are Agalloch, Opeth, White Ward, Alcest, MØL, Drudkh, Blood Incantation, Blut aus Nord, Rivers of Nihil, and other bands that are difficult to recommend during a normal workplace conversation.
 
-<!-- Suggested format if the progression is funny enough on its own:
+I started with Bach because music without lyrics helped me concentrate. I arrived at extreme metal by following that requirement to its logical conclusion.
 
-| Stage | What I needed                      | What I listened to |
-| ----- | ---------------------------------- | ------------------ |
-| 1     | Cover office noise                 | [artist/genre]     |
-| 2     | No English lyrics                  | [artist/genre]     |
-| 3     | Energy without words               | [artist/genre]     |
-| 4     | Vocals that function as percussion | [artist/genre]     |
+## Spotify Operational Security
 
-Only use the table if the actual artists make the escalation obvious.
--->
+I hide this from my coworkers. Not because I am ashamed of the music. I just do not want to explain an extreme metal band name to someone who asked for help with a spreadsheet.
 
-[ANECDOTE: Identify the moment you realized how far the optimization had gone.
-Possibilities: viewing your yearly Spotify summary, switching from Bach to an
-extreme-metal album without noticing, or hearing the music after taking your
-headphones off.]
+I close Spotify before sharing my screen. This is part of the checklist now. Close chat windows. Close Spotify before it reveals an album cover that converts a routine pull request discussion into a meeting with Human Resources.
 
-<!-- Possible payoff ingredients:
-- I started with Bach because music without lyrics helped me concentrate. I
-  arrived at [band] by following that requirement to its logical conclusion.
-- Extreme metal is instrumental music with a very angry woodwind section.
-- The vocals are not distracting because I have no idea what is being said.
-  Sometimes the song title does not help.
-- This was less a change in musical taste than a production optimization.
--->
+When someone asks what I listen to, "mostly instrumental music" is accurate enough. It describes Russian Circles perfectly and becomes progressively more technical as the vocals approach a growl.
 
-## The Headphone Privacy Protocol
-
-[Tell two or three short workplace stories about concealing the music. Keep the
-embarrassment aimed at yourself, not at coworkers who dislike the genre.]
-
-[PROMPTS:]
-
-- [Has someone asked what you were listening to? What safe answer did you give?]
-- [Have you quickly hidden Spotify, album art, a band name, or a song title while
-  sharing your screen?]
-- [Have you reduced the volume before unplugging headphones because you did not
-  trust the operating system to switch outputs correctly?]
-- [Have you used a respectable classical playlist as visual camouflage?]
-- [Is there an artist or album cover that would require an HR-friendly
-  explanation completely unrelated to the actual music?]
-- [Has a coworker discovered the truth and reacted differently than expected?]
-
-<!-- Optional framing:
-Treat this like operational security:
-- Verify the audio output before pressing play.
-- Keep Spotify outside the screen-share region.
-- Never let Bluetooth reconnect according to its own judgment.
-- Answer "What are you listening to?" with a genre at least two levels broader
-  than the truth.
--->
+Remote work fixed most of this. Nobody is cold calling a regional plumbing supplier six feet from my desk. No phone loudly announces its owner's Mountain Dew status.
 
 ## Unfortunately, There Is Research
 
-[Keep this short, perhaps three or four paragraphs. The post should not turn
-into a literature review. Explain that you researched the joke afterward and
-found that it was annoyingly plausible.]
+I treated this whole thing as a joke for years, but the research mostly agrees with the pipeline.
 
-[POINT: A study of 2,242 professional developers found that developers commonly
-use music to block background noise and regulate mood. They listen more while
-writing code or doing repetitive work, and less during code review or learning.]
+A survey of 2,242 professional software developers found that developers commonly listen to music to block background noise and regulate their mood. They reported listening more often while writing code or doing repetitive tasks, and less often during code review or while learning something new. That matches my experience. Music is great when I know where I am going. Difficult debugging still gets the pause button. ([Barton et al., 2019](https://doi.org/10.1109/MS.2019.2906312))
 
-[POINT: A 2022 systematic review of 95 articles and 154 experiments found that
-music with lyrics was more detrimental than instrumental music, especially for
-memory and reading comprehension. Instrumental music can still hurt difficult
-tasks, so do not claim that metal grants additional CPU cores.]
+A systematic review covering 95 articles and 154 experiments found that music with lyrics was more detrimental than instrumental music, particularly for memory and reading comprehension. Instrumental music was less disruptive, although it could still impair difficult tasks. The conclusion is not that understandable lyrics consume some of the same limited resources as language heavy work. ([Cheah et al., 2022](https://doi.org/10.1177/20592043221134392))
 
-[POINT: A 2024 study found that lyrics were more distracting when they were in
-the same language as the text being read. This supports the foreign-language
-step in the pipeline. Be explicit that growled vocals were not studied. That
-part is your field research.]
+A later experiment compared silence, lyrical music, and instrumental lo-fi music. Lyrics impaired verbal memory, visual memory, and reading comprehension by about 0.3 standard deviations. Instrumental music produced no credible improvement or impairment. Less distracting is not the same as smarter, but less distracting is useful when the alternative is an open office. ([Souza and Barbosa, 2023](https://doi.org/10.5334/joc.273))
 
-[POINT: Music can still help indirectly by improving mood, reducing
-mind-wandering, sustaining engagement, or masking worse office noise. That is a
-better explanation for productivity than "music makes you smarter."]
+The foreign language step has evidence too. A 2024 study found that reading comprehension suffered most when the lyrics used the same language as the written material. Native language lyrics were generally more disruptive than second language lyrics or silence. ([Du et al., 2024](https://doi.org/10.3389/fpsyg.2024.1363562))
 
-<!-- Candidate sources:
-- Barton et al., The Sound of Software Development:
-  https://doi.org/10.1109/MS.2019.2906312
-- Cheah et al., Background Music and Cognitive Task Performance:
-  https://doi.org/10.1177/20592043221134392
-- Souza and Barbosa, Should We Turn off the Music?:
-  https://doi.org/10.5334/joc.273
-- Du et al., Impact of Background Music on Reading Comprehension:
-  https://doi.org/10.3389/fpsyg.2024.1363562
-
-Read and cite only the claims you retain. Avoid turning correlation or
-self-reported habits into proof of productivity.
--->
+Nobody in these studies tested whether unintelligible shrieking from an atmospheric black metal album improves C# performance. There are apparently still gaps in the literature.
 
 ## Spotify Versus AI
 
-[Use the running career joke as the final escalation. Spotify may have produced
-a small benefit per hour, but it has been doing so for decades. AI has had only
-one or two years. This is a cumulative-impact joke, not a serious controlled
-comparison.]
+I have joked that Spotify has increased my productivity more than AI has. After looking at the research, I am not sure it is entirely a joke.
 
-[OPTIONAL DETAIL: Estimate your Spotify/Last.fm listening history. Add account
-age, total scrobbles, coding hours, or the earliest tracked year if the numbers
-are interesting. A real number will make the joke land harder.]
+AI saves time in obvious chunks. It writes a function, explains an unfamiliar API, or finds something I missed. Music works at a lower level. It gets me into the chair, keeps me there, and makes a tedious afternoon slightly less tedious. That is difficult to measure, but I have been doing it for most of my career. Small improvements add up when you repeat them for decades.
 
-<!-- Possible closing ingredients. Choose one idea and rewrite it yourself:
-- AI may save more time per use, but Spotify has a twenty-year head start.
-- Spotify has increased my career productivity more than AI. It also knows when
-  not to generate code.
-- The most productive software tool in my career may be a playlist whose song
-  titles I cannot safely display during a screen share.
-- I optimized away distracting lyrics and accidentally became a metalhead.
+## Going Full Circle
 
-End immediately after the payoff. No summary or sign-off.
--->
+Coding agents have also started reversing the pipeline. Tools like Claude Code handle more of the mechanical typing now while I spend more time directing and reviewing.
 
+Somewhere along the way I started listening to lyrics again. I freed up enough language processing capacity for Aesop Rock. Unfortunately, this may require more capacity than the code did.
+
+He has already summarized our approach to technological problems:
+
+> That's technology, innovate a difference
+>
+> A feat of engineering, a system made efficient
+>
+> There isn't a condition, complication, or revision
+>
+> Where the answer ain't to build a more sophisticated widget
+>
+> Aesop Rock, ["Mindful Solutionism"](https://aesoprock.bandcamp.com/track/mindful-solutionism)
+
+I spent decades finding music I could ignore so I could concentrate on writing code. Now I have outsourced some of the programming to a robot so I can finally pay attention to what everyone has been yelling about.
