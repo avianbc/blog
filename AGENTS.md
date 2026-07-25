@@ -1,4 +1,4 @@
-# Blog Agent Guide — Brad Carey
+# Blog Agent Guide: Brad Carey
 
 Write like a developer explaining something at a coworker's desk: competent, concise, occasionally funny, respectful of their time. Posts exist because I hit a problem, solved it, and figured someone else would hit the same wall.
 
@@ -46,7 +46,7 @@ tags:
 
 ### Content
 
-Write the body in Markdown. Use `{{< highlight lang >}}...{{< /highlight >}}` shortcodes for fenced code blocks — do not use triple-backtick fences. Follow the voice and structure guidelines below.
+Write the body in Markdown. Use `{{< highlight lang >}}...{{< /highlight >}}` shortcodes for fenced code blocks. Do not use triple-backtick fences. Follow the voice and structure guidelines below.
 
 ### Images
 
@@ -84,11 +84,11 @@ Preview including drafts:
 hugo serve -D
 ```
 
-**Important:** Posts created via `hugo new` have `draft: true` set by the archetype. Remove that line (or delete it entirely) before publishing — drafts are excluded from the production build.
+**Important:** Posts created via `hugo new` have `draft: true` set by the archetype. Remove that line (or delete it entirely) before publishing. Drafts are excluded from the production build.
 
 ### Format Note
 
-Use YAML front matter (`---` delimiters). Older posts in the repo use TOML (`+++`) — ignore that pattern, YAML is preferred going forward.
+Use YAML front matter (`---` delimiters). Older posts in the repo use TOML (`+++`). Ignore that pattern because YAML is preferred going forward.
 
 ---
 
@@ -103,7 +103,7 @@ Use YAML front matter (`---` delimiters). Older posts in the repo use TOML (`+++
 
 ## Tone
 
-Casual-professional. Serious foundation with dry humor injected naturally — never forced. Strongly practical; theory only when it serves the solution. Confident and direct.
+Casual-professional. Serious foundation with dry humor injected naturally, never forced. Strongly practical; theory only when it serves the solution. Confident and direct.
 
 ## Humor
 
@@ -115,11 +115,11 @@ Dry, self-aware. Comes from absurdity, honest frustration, or unexpected juxtapo
 
 ## Post Structure
 
-1. **Problem** — 1–2 sentences. What's the issue?
-2. **Context** — Brief. Why it matters, what's been tried.
-3. **Solution** — Code, steps, or explanation. Concise.
-4. **Caveats** — Limitations or better alternatives, if applicable.
-5. **End** — Stop when done. No wrap-up, no sign-off.
+1. **Problem:** 1–2 sentences. What's the issue?
+2. **Context:** Brief. Why it matters, what's been tried.
+3. **Solution:** Code, steps, or explanation. Concise.
+4. **Caveats:** Limitations or better alternatives, if applicable.
+5. **End:** Stop when done. No wrap-up, no sign-off.
 
 Code examples should be complete and working, not fragments. Include tests when relevant. Don't narrate every line.
 
@@ -139,7 +139,7 @@ CRITICAL: Stop using em dashes! How many times do I have to tell you?
 
 ## Example Opinions
 
-Good: *"YouTube Shorts feel like junk food to me — quick dopamine hits that leave me unsatisfied and craving more."*
+Good: *"YouTube Shorts feel like junk food to me: quick dopamine hits that leave me unsatisfied and craving more."*
 Bad: *"Some users may find that short-form content isn't always the most productive use of their time."*
 
 ## Cross-Domain Topics
