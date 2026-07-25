@@ -138,3 +138,58 @@ button {
     margin-top: 9px;
     width: 100%;
 }
+
+.author-bio {
+    display: flex;
+    gap: 1.6rem;
+    align-items: center;
+    margin: 4rem 0 2rem;
+    padding: 1.6rem;
+    border: 1px solid $light-border;
+    border-radius: 6px;
+}
+
+.author-bio__image {
+    flex: 0 0 auto;
+    width: 8.8rem;
+    height: 8.8rem;
+    object-fit: contain;
+}
+
+.author-bio__content {
+    min-width: 0;
+}
+
+.author-bio__name {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-size: 1.8rem;
+}
+
+.author-bio p {
+    margin: 0;
+}
+
+.author-bio__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.4rem;
+    margin-top: 0.8rem;
+}
+
+.colorscheme-dark .author-bio {
+    border-color: $dark-border;
+}
+
+@media only screen and (max-width: 480px) {
+    .author-bio {
+        align-items: flex-start;
+        gap: 1rem;
+        padding: 1.2rem;
+    }
+
+    .author-bio__image {
+        width: 6.4rem;
+        height: 6.4rem;
+    }
+}
