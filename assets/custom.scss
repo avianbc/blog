@@ -112,11 +112,11 @@ body[class^="colorscheme-"] table th {
     border-radius: 50%;
 }
 
-input[type=text],
-input[type=email],
-input[type=tel],
-select,
-textarea {
+.content form input[type=text],
+.content form input[type=email],
+.content form input[type=tel],
+.content form select,
+.content form textarea {
     width: 100%;
     padding: 12px 20px;
     border-radius: 4px;
@@ -124,19 +124,37 @@ textarea {
     resize: vertical;
     background-color: $light-background;
     color: $light-foreground;
-    border: 1px solid $dark-foreground;
+    border: 1px solid $light-border;
 }
 
-input[type=submit],
-button {
-    background-color: $link-color;
-    color: $light-background;
+.content form button[type=submit],
+.content form input[type=submit] {
+    background-color: #087a2f;
+    color: #fff;
     padding: 12px 20px;
     border: none;
     border-radius: 4px;
     cursor: pointer;
     margin-top: 9px;
     width: 100%;
+    transition: background-color 0.15s ease-in-out;
+}
+
+.content form button[type=submit]:hover,
+.content form button[type=submit]:focus-visible,
+.content form input[type=submit]:hover,
+.content form input[type=submit]:focus-visible {
+    background-color: #066326;
+}
+
+.colorscheme-dark .content form input[type=text],
+.colorscheme-dark .content form input[type=email],
+.colorscheme-dark .content form input[type=tel],
+.colorscheme-dark .content form select,
+.colorscheme-dark .content form textarea {
+    background-color: #2b2b2b;
+    color: $dark-foreground;
+    border-color: $dark-border;
 }
 
 .author-bio {
