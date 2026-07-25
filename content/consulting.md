@@ -40,15 +40,4 @@ Contact me for a personalized quote that fits your budget and objectives.
 
 ## Let's Connect
 
-I'm eager to learn about your projects and explore how I can contribute to your success.
-
-Feel free to reach out via email at **brad[at]bradleycarey[dot]com** or use the form below:
-
-<form action="https://api.web3forms.com/submit" method="POST">
-  <input type="hidden" name="access_key" value="079e5c51-4bd0-430b-a2bb-dbf2650911f6">
-  <input type="text" name="name" placeholder="Name (required)" required>
-  <input type="email" name="email" placeholder="Email (required)" required>
-  <input type="tel" name="tel" placeholder="Phone">
-  <textarea name="message" minlength="50" placeholder="Message (required)" required></textarea>
-  <button type="submit">Send</button>
-</form>
+Have a project or a stubborn technical problem? [Send me the details](/contact/).
