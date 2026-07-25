@@ -3,7 +3,7 @@ title: Contact
 date: 2016-05-03T00:00:00-05:00
 ---
 
-Got a question, project idea, or just want to say hi? Fill out the form below.
+I'm available for [consulting and 1099 contract work](/consulting/). If you have a project, a stubborn technical problem, or just want to say hi, send me a message.
 
 <form name="contact" method="POST" netlify netlify-honeypot="bot-field">
   <p hidden><input name="bot-field" /></p>
