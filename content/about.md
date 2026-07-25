@@ -2,82 +2,68 @@
 id: 317
 title: About
 date: 2015-01-23T18:50:28-04:00
+lastmod: 2026-07-25T12:00:00-04:00
+description: "Principal software engineer and tech lead specializing in legacy application modernization, architecture, performance, and developer tooling."
 author: brad
 layout: page
 guid: http://br4d.net/?page_id=317
 ---
 
-<div class="avatar centered"><img src="/images/brad.png" alt="avatar" class="avatar centered"></div>
+<div class="avatar centered"><img src="/images/brad.png" alt="Illustration of Bradley Carey" class="avatar centered"></div>
 
-Hey there! I'm Brad, a passionate engineer, hacker, and traveler.
+I'm a principal software engineer and tech lead who specializes in modernizing business critical legacy applications.
 
-As a **Principal Software Engineer - Tech Lead**, I love to breathe new life into legacy enterprise web apps using modern technologies.
+Most of my work lives where old software, years of technical debt, and a company's revenue meet. I help teams replace aging frameworks, improve architecture and performance, build reliable delivery pipelines, and move forward without stopping the business to rewrite everything from scratch.
 
-Here's a bit more about me:
+Basically, I make old software less frightening.
 
-- I have over a decade of professional experience in front-end, back-end, mobile, and devops.
-- I've been using Angular since its [alpha release](https://www.wired.com/2015/12/googles-angular-2-release-helps-push-javascript-beyond-the-browser/) in 2015.
-- I've led the development of several projects, rewriting legacy applications (jQuery, AngularJS, ASP.NET Web Forms, Silverlight, ColdFusion) using modern technologies such as Angular, React, and .NET Core.
+## Selected Results
 
-I've worked in a variety of domains:
+- Helped lead the architectural modernization of a legacy SaaS CRM built with ColdFusion and .NET.
+- Engineered a real time insurance rating platform that processed roughly 40 million rates per month.
+- Provided technical direction for a SaaS application responsible for approximately 75% of its company's monthly revenue.
+- Improved reporting performance by approximately 80%.
+- Introduced monitoring and reliability improvements for an insurance platform that achieved 99.99% uptime in 2019.
+- Migrated legacy build and deployment processes to modern CI/CD pipelines.
+- Helped modernize a state tax application that processed $107 million in tax revenue in one year.
 
-- Customer Relationship Management (CRM)
-- Architecture, Engineering, and Construction (AEC)
-- Insurance (Health, Auto, Homeowners, and more)
-- Healthcare, Human Resources, Law, Public Utilities, Commerce, Education
+## What I Can Help With
 
-I've also had the privilege to collaborate with some notable clients, including:
+- Legacy application modernization
+- Angular, TypeScript, C#, and .NET architecture
+- Incremental migrations that keep the existing business running
+- Front end, API, database, and reporting performance
+- CI/CD, developer tooling, and engineering workflows
+- Technical leadership and architecture reviews
+- Stabilizing inherited applications
+- AI assisted development workflows
 
-- [Progressive Casualty Insurance Company](https://www.progressive.com/)
-- [Nationwide Mutual Insurance Company](https://www.nationwide.com/)
-- [American Academy of Pediatrics](https://ohioaap.org/)
-- [Ohio Hospital Association](https://www.ohiohospitals.org)
-- [WV Independent Oil and Gas Association](https://iogawv.com/)
-- [Benjamin Rose Institute On Aging](https://www.benrose.org)
-- [The Greenbrier](https://www.greenbrier.com/)
-- [WV Board of Law Examiners](https://www.wvble.com)
-- [The City of South Charleston](https://cityofsouthcharleston.com/)
-- [WV State Tax Department](https://tax.wv.gov/)
-
-If you are interested in working with me, [feel free to reach out](/consulting/).
-
-## Favorite Technologies
-
-<a href="https://stackoverflow.com/users/636942/brad-c"><img class="float-right img-thumbnail" src="https://stackoverflow.com/users/flair/636942.png" width="208" height="58" alt="profile for Brad C at Stack Overflow, Q&amp;A for professional and enthusiast programmers" title="profile for Brad C at Stack Overflow, Q&amp;A for professional and enthusiast programmers"></a>
-
-- **Back-end / Desktop / Mobile**: C#, Ionic, Python
-- **Front-end**: JavaScript / TypeScript, Angular, React
-- **Databases**: SQL Server, PostgreSQL, MongoDB
-- **Cloud / DevOps**: AWS, Azure, Docker, Kubernetes
-- **Leftovers**: Powershell, Git
+I am available for consulting and 1099 contract work. See the [consulting page](/consulting/) for details or [send me a message](/contact/).
 
 ## Background
 
-I'm proud to hold a **B.S. in Computer Science** from [Marshall University](http://marshall.edu), where I also minored in **Mathematics** and maintained a 4.0 in-major GPA.
+I started working on state government .NET applications in 2012 after being selected for the [West Virginia Governor's Internship Program](https://intern.wv.gov/). I then spent several years building B2B software for clients across healthcare, insurance, professional associations, and public agencies.
 
-Here's a brief overview of my career journey:
+I later specialized in modernizing insurance platforms and now lead architecture and modernization work for an enterprise SaaS CRM. Along the way I have replaced or untangled applications built with Silverlight, ColdFusion, jQuery, AngularJS, ASP.NET Web Forms, and several technologies that were already considered legacy when I found them.
 
-- During college, I was selected for the [WV Governor’s Internship Program](https://intern.wv.gov/), where I had the opportunity to collaborate with developers at the WV State Tax Department.
-- I played a key role in modernizing an online filing web app that generated $107 million in tax revenue in a single year.
-- After my internship, I joined a B2B software contracting company. There, I crafted numerous web, mobile, and desktop apps across a variety of languages and frameworks.
-- Since then, I've been working remotely, focusing on modernizing legacy enterprise SaaS web applications using modern technologies.
-- I've re-architected and re-written many legacy SaaS applications, including real-time insurance rating web apps, agency management systems (AMS), and a CRM.
+I hold a B.S. in Computer Science from [Marshall University](https://www.marshall.edu/), where I minored in mathematics and maintained a 4.0 GPA within my major. The detailed chronology is available on [LinkedIn](https://www.linkedin.com/in/bradleycarey/).
 
-## Leisure
+## Current Focus
 
-When I'm not working, I enjoy:
+I have increasingly incorporated AI coding agents into development, migration, debugging, and internal tooling. The useful part is not generating isolated code snippets. It is reducing the cost of understanding and changing large existing systems.
 
-- **Traveling**: Working remotely gives me the freedom to travel and explore new places.
-- **Fitness**: As a [competitive powerlifter](https://symmetricstrength.com/lifter/avian), I prioritize healthy habits to balance out the time I spend in front of a screen. I've recently also dipped my toes into olympic weightlifting and long distance running.
-- **Playing guitar**: I'm passionate about all things music-related and own 7 guitars. In 2023 alone, I spent over 1,110 hours (46 days and 6 hours) listening to music!
-- **Contributing**: I actively share my knowledge and continue to learn on platforms like [Stack Overflow](https://stackoverflow.com/users/636942/brad-c) and [/r/learnprogramming](http://reddit.com/r/learnprogramming).
+I am documenting the workflows that produce measurable results while separating the useful techniques from demos that work well for fifteen minutes. One early example is [building a full CLI for a legacy application in one afternoon](/posts/building-a-cli-for-a-legacy-app-with-ai/).
 
-## About The Site
+## Outside Work
 
-CI/CD pipeline by Netlify [![Netlify Status](https://api.netlify.com/api/v1/badges/bde75bf8-d2a2-4f5a-8bfe-4e3513b5cea8/deploy-status)](https://app.netlify.com/sites/bradleycarey/deploys)
+I compete in [powerlifting](https://symmetricstrength.com/lifter/avian), train in Olympic weightlifting, run long distances, travel, and play guitar. I own seven guitars, which is either a collection or an inventory problem.
 
-The site is built with [Hugo](https://gohugo.io/) static site generator. Old blog posts were migrated from an ancient WordPress site.
+I also listen to an unreasonable amount of music. This eventually produced [The Software Engineer to Metalhead Pipeline](/posts/the-software-engineer-to-metalhead-pipeline/).
 
-Check out the [Github repository](https://github.com/avianbc/blog) for this site.
+You can also find me on [GitHub](https://github.com/avianbc/) and [Stack Overflow](https://stackoverflow.com/users/636942/brad-c).
 
-Want to get in touch? Head over to the [contact page](/contact/).
+## About This Site
+
+This site is built with [Hugo](https://gohugo.io/) and deployed through Netlify. Some of the older posts were migrated from an ancient WordPress installation and have survived more platform changes than several production applications.
+
+The source is available in the [GitHub repository](https://github.com/avianbc/blog).
