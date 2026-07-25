@@ -1,7 +1,7 @@
 baseurl = "https://bradleycarey.com"
 title = "bradleycarey.com"
 theme = "hugo-coder"
-languagecode = "en"
+locale = "en"
 defaultcontentlanguage = "en"
 pagination.pagerSize = 20
 googleAnalytics = "G-EPD3KTTXVQ"
