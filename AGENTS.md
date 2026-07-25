@@ -10,12 +10,13 @@ Place new posts in `content/posts/`. Use a short, descriptive kebab-case filenam
 
 ### Front Matter
 
-Use YAML front matter delimited by `---`. `title` and `date` are required. Use ISO 8601 for dates.
+Use YAML front matter delimited by `---`. `title`, `date`, and `description` are required. Use ISO 8601 for dates. Write a unique, plain-language description that accurately summarizes the post. Keep it concise enough to work as a search result and social preview.
 
 ```yaml
 ---
 title: "Your Post Title"
 date: 2026-03-17T12:00:00-05:00
+description: "A concise summary of the problem and what the article gives the reader."
 categories:
   - Programming
 tags:
@@ -23,17 +24,20 @@ tags:
 ---
 ```
 
-**Available fields (all optional except `title` and `date`):**
+**Available fields (all optional except `title`, `date`, and `description`):**
 
 | Field             | Type   | Description                                                 |
 | ----------------- | ------ | ----------------------------------------------------------- |
 | `title`           | string | Post title.                                                 |
 | `date`            | string | Publication date (ISO 8601).                                |
+| `description`     | string | Concise summary used by search engines and social previews. |
+| `lastmod`         | string | Date of a substantial update (ISO 8601).                    |
 | `categories`      | list   | Top-level groupings (e.g. `Programming`, `Fitness`).        |
 | `tags`            | list   | Specific topic tags.                                        |
 | `series`          | list   | Groups related posts (e.g. `Experiments`).                  |
 | `author`          | list   | Author name(s). Omit unless overriding site default.        |
 | `featuredImage`   | string | Path or URL to an image displayed below post metadata.      |
+| `images`          | list   | Images used by Open Graph and social preview metadata.       |
 | `math`            | bool   | Enable MathJax for this post. Default `false`.              |
 | `katex`           | bool   | Enable KaTeX for this post. Default `false`.                |
 | `disableComments` | bool   | Disable comments on this post. Default `false`.             |
@@ -47,6 +51,18 @@ Write the body in Markdown. Use `{{< highlight lang >}}...{{< /highlight >}}` sh
 ### Images
 
 Store images in `static/images/YYYY/filename.ext`. Reference them as `/images/YYYY/filename.ext` in Markdown or in `featuredImage`.
+
+For a custom social preview, create a 1200 by 630 pixel PNG or JPEG and set both fields:
+
+```yaml
+featuredImage: "/images/2026/my-post-title.png"
+images:
+  - "/images/2026/my-post-title.png"
+```
+
+`featuredImage` displays the image in the article. `images` supplies it to Open Graph and social cards. A featured image alone is not a social preview.
+
+Use meaningful alt text for Markdown images. Resize and compress images before committing them. Include width and height when writing raw HTML image tags. Do not lazy-load an image that appears in the initial viewport.
 
 ### Hugo CLI
 

@@ -1,6 +1,7 @@
 ---
 title: "The Software Engineer to Metalhead Pipeline"
 date: 2026-07-20T12:00:00-04:00
+description: "How open offices, instrumental music, shoegaze, and unintelligible screaming gradually turned a software engineer into a metalhead."
 categories:
   - Programming
 tags:

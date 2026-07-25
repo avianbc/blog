@@ -12,6 +12,7 @@ enableGitInfo = true
 author = "Bradley Carey"
 description = "Bradley Carey's personal website, featuring articles and resources on software engineering, web development, and more."
 keywords = "blog,programming,software engineering,web development,technology,productivity,consulting,angular"
+images = ["/images/social-default.png"]
 info = "Principal Software Engineer, Tech Lead"
 avatarurl = "images/logo.png"
 faviconSVG = "images/bird.svg"
@@ -63,7 +64,7 @@ url = "https://www.linkedin.com/in/bradley-carey-83ba3554/"
 name = "RSS"
 icon = "fa fa-rss"
 weight = 4
-url = "https://bradleycarey.com/index.xml"
+url = "https://bradleycarey.com/posts/index.xml"
 rel = "alternate"
 type = "application/rss+xml"
 [[params.social]]
@@ -71,8 +72,6 @@ name = "Sitemap"
 icon = "fa fa-sitemap"
 weight = 5
 url = "https://bradleycarey.com/sitemap.xml"
-rel = "alternate"
-type = "application/rss+xml"
 
 [[menu.main]]
 name = "Blog"
