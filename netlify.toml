@@ -1,5 +1,5 @@
 [build]
-command = "cd dashboard && pnpm install --frozen-lockfile && pnpm run build && cd .. && hugo"
+command = "cd dashboard && corepack pnpm install --frozen-lockfile && corepack pnpm run build && cd .. && hugo && node scripts/check-publish.mjs"
 publish = "public"
 
 [build.environment]
